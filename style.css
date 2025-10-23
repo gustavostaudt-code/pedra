@@ -1,0 +1,62 @@
+ /* Estilo geral */
+body {
+    background: linear-gradient(to bottom, #bba3a3, #3c3c8a);
+    color: #a75858;
+    font-family: "Bai Jamjuree", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Container principal */
+main {
+    text-align: center;
+    max-width: 700px;
+    background-color: rgba(107, 58, 58, 0.05);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(8px);
+}
+
+/* Imagens dentro dos passos */
+img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* Passos: apenas o ativo é exibido */
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display: block;
+}
+
+/* Botões */
+button {
+    background-color: #00bcd4;
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px 5px;
+    font-size: 1rem;
+    font-family: "Bai Jamjuree", sans-serif;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+button:hover {
+    background-color: #0097a7;
+    transform: scale(1.05);
+}
+
+button:active {
+    background-color: #007c91;
+}
